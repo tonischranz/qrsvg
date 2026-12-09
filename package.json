@@ -1,5 +1,5 @@
 {
-  "name": "qr-code-svg",
+  "name": "tonischranz/qrsvg",
   "version": "0.1.0",
   "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
   "main": "./qr-svg.js",
