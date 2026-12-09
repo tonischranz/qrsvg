@@ -1,0 +1,40 @@
+{
+  "name": "qr-code-svg",
+  "version": "0.1.0",
+  "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
+  "main": "./qr-svg.js",
+  "module": "./qr-svg.js",
+  "exports": {
+    ".": {
+      "import": "./qr-svg.js",
+      "require": "./qr-svg.js",
+      "default": "./qr-svg.js"
+    }
+  },
+  "files": [
+    "qr-svg.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "qr",
+    "qrcode",
+    "qr-code",
+    "svg",
+    "barcode",
+    "javascript",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tonischranz/qrsvg.git"
+  },
+  "homepage": "https://github.com/tonischranz/qrsvg#readme",
+  "bugs": {
+    "url": "https://github.com/tonischranz/qrsvg/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
