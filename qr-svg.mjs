@@ -318,3 +318,10 @@ class QRCodeSVG {
 </svg>`;
   }
 }
+
+function qrSVG(url, o) {
+  return new QRCodeSVG(url,o).toSVG()
+}
+
+export default QRCodeSVG;
+export { qrSVG };

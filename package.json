@@ -2,12 +2,12 @@
   "name": "tonischranz/qrsvg",
   "version": "0.1.0",
   "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
+  "type": "module",
   "main": "./qr-svg.js",
   "module": "./qr-svg.js",
   "exports": {
     ".": {
       "import": "./qr-svg.js",
-      "require": "./qr-svg.js",
       "default": "./qr-svg.js"
     }
   },
