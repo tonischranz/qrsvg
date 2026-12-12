@@ -3,16 +3,16 @@
   "version": "0.1.0",
   "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
   "type": "module",
-  "main": "./qr-svg.js",
-  "module": "./qr-svg.js",
+  "main": "./qr-svg.mjs",
+  "module": "./qr-svg.mjs",
   "exports": {
     ".": {
-      "import": "./qr-svg.js",
-      "default": "./qr-svg.js"
+      "import": "./qr-svg.mjs",
+      "default": "./qr-svg.mjs"
     }
   },
   "files": [
-    "qr-svg.js",
+    "qr-svg.mjs",
     "README.md",
     "LICENSE"
   ],
