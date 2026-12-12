@@ -5,7 +5,6 @@ Leichtgewichtige QR-Code SVG Bibliothek
 ```js
 import { qrSVG } from './qr-svg.mjs';
 
-// 3. Im Browser rendern
 document.getElementById('qr-container').innerHTML = qrSVG('https://example.com');
 ```
 
