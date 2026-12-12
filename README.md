@@ -1,8 +1,16 @@
 # qrsvg
 Leichtgewichtige QR-Code SVG Bibliothek in Vanilla JS
 
+
 ```js
-import QRCodeSVG from './qr-svg.js';
+import { qrSVG } from './qr-svg.mjs';
+
+// 3. Im Browser rendern
+document.getElementById('qr-container').innerHTML = qrSVG('https://example.com');
+```
+
+```js
+import QRCodeSVG from './qr-svg.mjs';
 
 // 1. Erstellen einer Instanz
 const qr = new QRCodeSVG('https://example.com', {
@@ -18,10 +26,4 @@ const svgString = qr.toSVG();
 
 // 3. Im Browser rendern
 document.getElementById('qr-container').innerHTML = svgString;
-```
-```js
-import { qrSVG } from './qr-svg.js';
-
-// 3. Im Browser rendern
-document.getElementById('qr-container').innerHTML = qrSVG('https://example.com');
 ```
