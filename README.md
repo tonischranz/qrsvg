@@ -1,5 +1,5 @@
 # qrsvg
-Leichtgewichtige QR-Code SVG Bibliothek in Vanilla JS
+Leichtgewichtige QR-Code SVG Bibliothek
 
 
 ```js
