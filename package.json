@@ -1,6 +1,6 @@
 {
   "name": "@toni.schranz/qrsvg",
-  "version": "0.1.2",
+  "version": "1.0.0",
   "author": "Toni Schranz",
   "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
   "type": "module",
