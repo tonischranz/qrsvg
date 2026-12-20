@@ -1,6 +1,6 @@
 {
-  "name": "qrsvg",
-  "version": "0.1.0",
+  "name": "@toni.schranz/qrsvg",
+  "version": "0.1.2",
   "author": "Toni Schranz",
   "description": "Lightweight, zero-dependency JavaScript library for generating SVG QR codes.",
   "type": "module",
@@ -26,7 +26,7 @@
     "javascript",
     "zero-dependency"
   ],
-  "license": "MIT",
+  "license": "BSD 3-Clause",
   "repository": {
     "type": "git",
     "url": "https://github.com/tonischranz/qrsvg.git"
